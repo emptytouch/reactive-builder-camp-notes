@@ -32,9 +32,17 @@
 | 第一次部署 +80 | <https://github.com/emptytouch/reactive-builder-camp-notes/blob/main/notes/d3-first-deploy-task.md> |
 | 跨链回调三步走（必做） | <https://github.com/emptytouch/reactive-builder-camp-notes/blob/main/notes/d4-callback-task.md> |
 | 定时或动态订阅 | <https://github.com/emptytouch/reactive-builder-camp-notes/blob/main/notes/d5-cron-task.md> |
+| 跑通你的项目（必做） | <https://github.com/emptytouch/reactive-builder-camp-notes/blob/main/notes/d9-run-task.md>｜参赛仓库 <https://github.com/emptytouch/reactive-coldswitch> |
 | 项目方向卡 | <https://github.com/emptytouch/reactive-builder-camp-notes/blob/main/notes/d6-direction-card.md> |
 
-## 还没做完的两件
+## 还没做完的（冲刺期 11/30–12/05）
 
 1. **DoraHacks 报名**：需本人登录，拿到 BUIDL 链接 / 截图后回填方向卡。
-2. **D8 拆解项目**：`notes/2026-11-23.md` 已建好，但三段时序图和仓库骨架要今天真正做出来；做完把结果填进笔记再打卡。
+2. **参赛仓库 push**：`reactive-coldswitch` 本地已 commit，需本人 `git push -u origin main`。
+3. **D13 提交包**：<3 分钟演示视频；DoraHacks 正式提交（营内 12/05 23:59 前，官方 12/06 04:00）。
+
+## 已完成（2026-11-29 更新）
+
+- D8 拆解项目：参赛仓库 `reactive-coldswitch` 已建，三段时序图见其 `docs/architecture.md`。
+- D9 跑通你的项目（必做）：三段链路实测跑通，三笔交易见 [d9-run-task.md](notes/d9-run-task.md)。
+- 核心任务进度：D1/D2/D3/D4/D5/D6/D9 已完成，结业两个必做任务（跨链回调三步走 ✅ + 跑通你的项目 ✅）已齐。
