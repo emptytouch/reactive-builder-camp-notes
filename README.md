@@ -81,6 +81,15 @@ Reactive Network 让合约自己「动起来」：任意链上发生事件（转
 | D4 | 从监控到动作：跨链回调三步走（必做） | [notes/d4-callback-task.md](notes/d4-callback-task.md)（三笔链路交易 + 失败实验） |
 | D5 | 定时任务与动态订阅（Cron / 运行时增删订阅） | [docs/lessons/D05-cron-and-dynamic-subscription.md](docs/lessons/D05-cron-and-dynamic-subscription.md)｜任务提交件 [notes/d5-cron-task.md](notes/d5-cron-task.md) |
 | D6 | 选题：项目方向卡 + DoraHacks 报名 | [notes/d6-direction-card.md](notes/d6-direction-card.md)（第一版；报名截图待补） |
+| D8 | 拆解项目：三段时序图 + 仓库骨架 | [docs/lessons/D08-break-down-project.md](docs/lessons/D08-break-down-project.md)（ColdSwitch 版） |
+| D9 | 跑通你的项目（必做） | [docs/lessons/D09-run-your-project.md](docs/lessons/D09-run-your-project.md) |
+| D10 | 加保护：三层保护 + 权限锁死 | [docs/lessons/D10-add-protection.md](docs/lessons/D10-add-protection.md) |
+| D11 | 写测试：六个用例覆盖三类失败 | [docs/lessons/D11-write-tests.md](docs/lessons/D11-write-tests.md) |
+| D12 | 工程化：一键部署 + README + AI 声明 | [docs/lessons/D12-engineering.md](docs/lessons/D12-engineering.md) |
+| D13 | 提交包：三笔交易哈希 + 视频 | [docs/lessons/D13-submission-package.md](docs/lessons/D13-submission-package.md) |
+| D14 | Demo Day · 结营：四项评分标准 | [docs/lessons/D14-demo-day.md](docs/lessons/D14-demo-day.md) |
+
+> 第 2 周精讲统一围绕参赛项目 **Reactive ColdSwitch**（赛道 2 / 场景 2 钱包守护）展开，给出具体代码骨架与命令，不是概念复述。
 
 ## 学习资源
 
